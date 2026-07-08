@@ -8,5 +8,8 @@ namespace UtilitariosApp
 {
     internal class Endereco
     {
+
+       
+
     }
 }
